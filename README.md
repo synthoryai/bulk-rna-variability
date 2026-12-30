@@ -59,3 +59,5 @@ Synthory conducted a secondary analysis with internal AI review. The numerical c
 - [GSE136324 · Marrow biopsies · gene expression](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136324)
 - [GSE136337 · Matched marrow study · sorted cells and expression data](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136337)
 - [Sound Life · circulating immune-cell populations and RNA measurements](https://doi.org/10.1038/s41586-025-09686-5)
+- [Primary marrow methods](https://doi.org/10.1371/journal.pmed.1003323)
+- [Sound Life dataset](https://doi.org/10.57785/bn17-3h16)
