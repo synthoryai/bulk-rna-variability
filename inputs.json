@@ -1,0 +1,10 @@
+{
+  "blood.json": {
+    "bytes": 122960,
+    "sha256": "fd2e4403a7ef1f78b00731fbd0cc7bcc0ab83390aa0578c0d5b9b67a3a7368d8"
+  },
+  "marrow.json": {
+    "bytes": 104159,
+    "sha256": "966bf98c2c4d608344c5ac74e8e1d3e4ec5c0396dcabb0c4d7011a7d4c9cc175"
+  }
+}

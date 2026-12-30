@@ -1,0 +1,80 @@
+{
+  "repo": "bulk-rna-variability",
+  "title": "When the reference label is missing",
+  "units": "96 gene comparisons · two donor panels",
+  "level": "Intermediate benchmark reproduction",
+  "source": "Eligible gene lists, reconstruction statistics and frozen predictions",
+  "scope": "The public check redraws the same panels, assigns labels from stored measurements and rescores predictions. It does not rebuild donor-level reconstruction models, access raw cells or regenerate model responses.",
+  "next": "Assess reconstruction quality and class coverage before ranking methods. Use fresh donors, both classes and adequate precision.",
+  "field": "Cell mixture modeling · Benchmark design",
+  "lead": "Only eight of 96 new gene comparisons yielded an evaluable label.",
+  "question": "Can the spread of bulk RNA measurements distinguish changes in cell composition from changes within lineages?",
+  "method": "New panels reused the donor cohorts. We nominated 48 genes from 6,844 eligible in marrow and 48 from 8,233 in blood. We compared predictions with labels inferred from cell fractions and cell-specific RNA.",
+  "results": "The new panels reused donor cohorts. Only one of 48 marrow and seven of 48 Sound Life blood genes resolved. Both the variability rule and Synthory matched all eight. Marrow lacked a resolved composition example. Blood had just two. Both missed the five-per-class and median correlation requirements.",
+  "limit": "The labels are based on modeled reconstructions. Error on the other 88 is unknown. Marrow balanced accuracy is undefined. Reporting 100% accuracy across the panels would erase almost all the attempted tests.",
+  "checks": "The scorer assigned weak agreement as the first recorded reason in 41 marrow and 31 blood cases. Another three had missing atlas background and also fell below the correlation threshold in the fallback. Median correlations were 0.240 and 0.233 against a 0.40 requirement.",
+  "refs": [
+    [
+      "GSE136324 · Marrow biopsies · gene expression",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136324"
+    ],
+    [
+      "GSE136337 · Matched marrow study · sorted cells and expression data",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136337"
+    ],
+    [
+      "Sound Life · circulating immune-cell populations and RNA measurements",
+      "https://doi.org/10.1038/s41586-025-09686-5"
+    ]
+  ],
+  "figures": [
+    {
+      "tab": "Coverage",
+      "title": "Resolved cases out of 48 per panel",
+      "caption": "Each panel reused previously studied donors. Classifiable labels require agreement across reconstructions. These counts measure coverage.",
+      "axis": "Genes",
+      "digits": 0,
+      "rows": [
+        [
+          "Marrow",
+          "marrow/resolved"
+        ],
+        [
+          "Blood",
+          "blood/resolved"
+        ]
+      ],
+      "threshold": 48,
+      "threshold_label": "Genes offered"
+    },
+    {
+      "tab": "Classes",
+      "title": "Neither panel met both class minima",
+      "caption": "Minimum of five resolved genes per class. Median reconstruction correlations also fell below 0.40 in both panels.",
+      "axis": "Genes",
+      "digits": 0,
+      "rows": [
+        [
+          "Marrow · composition",
+          "marrow/composition"
+        ],
+        [
+          "Marrow · within lineage",
+          "marrow/within_lineage"
+        ],
+        [
+          "Blood · composition",
+          "blood/composition"
+        ],
+        [
+          "Blood · within lineage",
+          "blood/within_lineage"
+        ]
+      ],
+      "threshold": 5,
+      "threshold_label": "Minimum per class"
+    }
+  ],
+  "absolute": 1e-12,
+  "relative": 0
+}

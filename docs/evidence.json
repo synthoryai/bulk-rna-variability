@@ -1,0 +1,56 @@
+{
+  "blood": {
+    "any_weak": 31,
+    "composition": 2,
+    "conditional_hits": {
+      "constant": 5,
+      "iqr": 7,
+      "plain": 5,
+      "synthory": 7
+    },
+    "eligible": 8233,
+    "gate": false,
+    "median_rho": 0.23349753694581282,
+    "offered": 48,
+    "reason_counts": {
+      "no_dominance": 9,
+      "resolved": 7,
+      "unstable": 1,
+      "weak_agreement": 31
+    },
+    "resolved": 7,
+    "unresolved": 41,
+    "within_lineage": 5
+  },
+  "combined": {
+    "any_weak": 75,
+    "offered": 96,
+    "resolved": 8,
+    "unresolved": 88,
+    "weak_first": 72
+  },
+  "decision": "Coverage only",
+  "marrow": {
+    "any_weak": 44,
+    "composition": 0,
+    "conditional_hits": {
+      "constant": 1,
+      "iqr": 1,
+      "plain": 1,
+      "synthory": 1
+    },
+    "eligible": 6844,
+    "gate": false,
+    "median_rho": 0.2403050262407101,
+    "offered": 48,
+    "reason_counts": {
+      "missing_background": 3,
+      "resolved": 1,
+      "unstable": 3,
+      "weak_agreement": 41
+    },
+    "resolved": 1,
+    "unresolved": 47,
+    "within_lineage": 1
+  }
+}
