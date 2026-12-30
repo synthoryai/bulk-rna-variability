@@ -1,6 +1,6 @@
-# When the reference label is missing
+# How often could bulk RNA variability be evaluated?
 
-Only eight of 96 new gene comparisons yielded an evaluable label.
+Only 8 of 96 gene comparisons had a usable reference label. Agreement on those eight leaves general accuracy unknown.
 
 [Interactive article](https://synthoryai.github.io/bulk-rna-variability/) · [Methods and decisions](METHODS.md) · [Full verification runs](https://github.com/synthoryai/bulk-rna-variability/actions/workflows/verify.yml) · [CSV](docs/estimates.csv) · [JSON](docs/evidence.json)
 
@@ -18,7 +18,7 @@ The labels are based on modeled reconstructions. Error on the other 88 is unknow
 
 The public check redraws the same panels, assigns labels from stored measurements and rescores predictions. It does not rebuild donor-level reconstruction models, access raw cells or regenerate model responses.
 
-The starting inputs are Eligible gene lists, reconstruction statistics and frozen predictions. [Manifest](inputs.json) · [Reference answers](expected.json) · [Study implementation](study.py)
+Inputs include eligible gene lists, reconstruction statistics and frozen predictions. [Manifest](inputs.json) · [Reference answers](expected.json) · [Study implementation](study.py)
 
 Use 64-bit CPython 3.13.5. The example below uses Windows PowerShell.
 
